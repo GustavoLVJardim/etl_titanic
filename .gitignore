@@ -1,0 +1,8 @@
+# Ambientes virtuais e ferramentas do Python
+.venv/
+.python-version
+__pycache__/
+*.pyc
+
+# Pasta de dados locais (ETL)
+data/
